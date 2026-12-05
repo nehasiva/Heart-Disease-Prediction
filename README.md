@@ -51,6 +51,7 @@ Heart-Disease-Prediction/
 ```
 
 ## 📊 Dataset
+**Dataset Source:** [UCI Machine Learning Repository – Heart Disease Dataset](https://archive.ics.uci.edu/dataset/45/heart+disease)
 
 The project uses the Cleveland Heart Disease dataset from the UCI Machine Learning Repository.
 
@@ -96,7 +97,12 @@ The project uses Logistic Regression for binary classification.
 | F1-score | 0.87 | 0.87 |
 
 Overall test accuracy: **86.89%**
+### Confusion Matrix
 
+| | Predicted: No Disease | Predicted: Disease |
+|---|---:|---:|
+| Actual: No Disease | 27 | 6 |
+| Actual: Disease | 2 | 26 |
 These results represent performance on the project's test split and should not be interpreted as clinical validation.
 
 ## 🖥️ Application Features
@@ -108,19 +114,16 @@ These results represent performance on the project's test split and should not b
 - Confidence information
 - Professional Charcoal & Gold interface
 
+
 ## 📸 Application Screenshots
 
-Add your uploaded screenshots here using their actual GitHub paths.
+### HeartCare AI Dashboard
 
-Example:
-
-```markdown
 ![HeartCare AI Dashboard](screenshots/dashboard.png)
-```
 
-```markdown
+### Heart Disease Prediction Result
+
 ![Prediction Result](screenshots/prediction_result.png)
-```
 
 ## 🚀 Installation and Execution
 
