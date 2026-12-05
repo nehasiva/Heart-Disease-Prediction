@@ -119,11 +119,15 @@ These results represent performance on the project's test split and should not b
 
 ### HeartCare AI Dashboard
 
-![HeartCare AI Dashboard](screenshots/dashboard.png)
+![HeartCare AI Dashboard](dashboard.png)
 
-### Heart Disease Prediction Result
+### Patient Input Interface
 
-![Prediction Result](screenshots/prediction_result.png)
+![Patient Input](patient_input.png)
+
+### Prediction Result
+
+![Prediction Result](prediction_result.png)
 
 ## 🚀 Installation and Execution
 
